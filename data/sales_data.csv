@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Region,Quantity,Unit_Price,Sales,Profit
+1001,2026-01-05,Laptop,Electronics,West,2,50000,100000,12000
+1002,2026-01-08,Mouse,Accessories,North,5,500,2500,500
+1003,2026-01-12,Keyboard,Accessories,South,3,1500,4500,900
+1004,2026-02-03,Monitor,Electronics,East,2,12000,24000,3600
+1005,2026-02-10,Chair,Furniture,West,4,5000,20000,4000
+1006,2026-02-15,Desk,Furniture,North,1,8000,8000,1200
+1007,2026-03-02,Laptop,Electronics,South,1,50000,50000,6000
+1008,2026-03-07,Mouse,Accessories,East,10,500,5000,1000
+1009,2026-03-18,Monitor,Electronics,West,3,12000,36000,5400
+1010,2026-04-01,Chair,Furniture,South,2,5000,10000,2000
